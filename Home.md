@@ -16,9 +16,10 @@ and pygame
 `import pygame`
 
 now lets create an window
-`window = Board(1280 , 720,  fps=60,     bg=(74, 255, 255))`
+`window = Board(1280 , 720,  fps=60,     bg=(74, 255, 255))
                   ^    ^        ^                ^
                 width height   fps limit       background rgb value
+
 
 lets update the window
 `window.update()`
@@ -29,18 +30,18 @@ now making an entity is easy
 `bob = Entity(window,          "bob",500,500,Sprite(path="bob.png"), 250, 250)`
                ^                 ^    ^   ^     ^                     ^    ^
             the window variable|name| X| Y| the Sprite image  |     width  height
-
+`
 
 # The game Loop
-`while True:`
-` window.loop_init()` init the loop
-` bob.render()`
-` window.update()`
+`while True:
+  window.loop_init() #init the loop
+  bob.render()
+  window.update()`
 
 # Key input
 (in the gameloop before the window update)
-`if window.get_key_state(pygame.K_a):`
-` bob.change_x(100)`
+`if window.get_key_state(pygame.K_a):
+  bob.change_x(100)`
 
 
 
