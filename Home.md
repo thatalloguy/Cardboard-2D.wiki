@@ -16,9 +16,13 @@ and pygame
 `import pygame`
 
 now lets create an window
-`window = Board(1280 , 720,  fps=60,     bg=(74, 255, 255))
-                  ^    ^        ^                ^
-                width height   fps limit       background rgb value
+`window = Board(Width, Height)`
+||Other things you could add are:||
+`title` EXAMPLE: `title="Hello world"`
+`bg`    EXAMPLE: `bg=(255,255,255)`
+`fps`   EXAMPLE: `fps=60`
+`fullscreen` EXAMPLE: `fullscreen=True`
+`icon`  EXAMPLE: `icon="images/icon/icon.png"`
 
 
 lets update the window
