@@ -28,24 +28,24 @@ now lets create an window
 lets update the window
 `window.update()`
 
+
+# Creating a Camera
+`camera = Camera()`
+
 # Creating an Entity
 
 now making an entity is easy
-`bob = Entity(window,          "bob",500,500,Sprite(path="bob.png"), 250, 250)`
-               ^                 ^    ^   ^     ^                     ^    ^
-            the window variable|name| X| Y| the Sprite image  |     width  height
-`
+`bob = Entity(camera,"bob",[500,500],Sprite(path="bob.png"), 250, 250)`
+
 
 # The game Loop
-`while True:
-  window.loop_init() #init the loop
-  bob.render()
-  window.update()`
+`while True:`
+`  window.loop_init() #init the loop`
+`  camera.custom_draw(bob)`
+`  camera.update()`
+`  window.update()`
 
-# Key input
-(in the gameloop before the window update)
-`if window.get_key_state(pygame.K_a):
-  bob.change_x(100)`
+
 
 
 
