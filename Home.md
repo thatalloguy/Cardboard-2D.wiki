@@ -40,9 +40,10 @@ now making an entity is easy
 
 # The game Loop
 `while True:`
-`  window.loop_init() #init the loop`
-`  camera.custom_draw(bob)`
-`  camera.update()`
+`events = pygame.event.get()
+    for event in events:
+        if event.type == pygame.QUIT: 
+            pygame.quit()`
 `  window.update()`
 
 
